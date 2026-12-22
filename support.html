@@ -149,6 +149,58 @@ signals look unusual, so it can adapt - for example a sick day recovers more
 gently, and a travel day tolerates a shifted schedule. Tags only affect the
 day you put them on.</p>
 
+<h3>How does the plan estimate my evening, and why does it say "near"?</h3>
+<p>The plan opens from the "Rest of day" card and starts from the level you have
+now. The hours without a workout follow your usual day, the median of your own
+recent days at the same time since waking. A workout uses the estimate of "What a
+workout would cost" in the Training tab. The night uses the estimate of "Tonight's
+sleep", from the bedtime you set to your usual wake time. The plan appears once
+seven days are recorded, because your usual day is drawn from them.</p>
+<p>It says "near" because it is an estimate: your evening may not follow your usual
+day, and a workout keeps costing a little for hours afterwards. The plan never
+changes your score.</p>
+
+<h3>What does "to spare" mean?</h3>
+<p>The points you would have left at bedtime above the level you want to keep. If you
+want to keep 30 and a usual evening would end near 49, the "Rest of day" card says
+"About 19 points to spare above 30 at bedtime". You set the level to keep in the
+plan, under "Keep in reserve at bedtime". It is 30 at first and can go from 10 to
+60.</p>
+<p>Once you plan a workout, the card counts it and says "With your plan". When
+nothing would be left to spare, it gives the level you would end near instead.
+Like the plan, the figure is an estimate.</p>
+
+<h3>Why is part of a heart-rate curve dashed?</h3>
+<p>Because Vigor has no reading for that stretch. The solid line covers measured time
+only. When the readings stop for more than four times their usual spacing, and for
+at least 90 seconds, a straight dashed line joins the last reading before the gap
+to the first one after it. The curve then runs from the first reading to the last,
+and you still see which part of it was measured. The text under the chart says how
+many readings there are and how far apart they came.</p>
+
+<h3>Why do the average, peak and low under a heart-rate chart differ from version 1.8, or from the receipt above it?</h3>
+<p>Up to version 1.8 these figures also counted the two minutes after the event you
+had opened. They now cover the event itself, from its start to its end, as the
+receipt does. The two minutes after it are still drawn, lighter, past a mark named
+"End".</p>
+<p>The receipt can still give another average or another peak. The chart counts every
+reading, and the receipt counts those the day was computed from. The two differ, for
+example, when some readings reached your phone after that day was computed or, on
+iPhone, when Apple Health keeps several readings as one average, as it can for a
+workout saved on the iPhone. A sentence under the chart then says so.</p>
+
+<h3>How is "Heart rate fell" measured after a workout, and when is it not shown?</h3>
+<p>Vigor averages the readings of the last 15 seconds of the workout. It compares
+that average with the reading nearest to one minute after the end, and with the one
+nearest to two minutes, each at most 10 seconds from its mark. The line gives both
+differences in beats per minute and, in brackets, how many readings they rest on.
+They are differences between readings, not a judgement of your fitness.</p>
+<p>When there are too few readings, the card says so and gives no figure: fewer than
+three in the two minutes after the workout, none in its last 15 seconds, or none
+close to either mark. When your heart rate was no lower at either mark, the card
+says that it did not fall. Two workouts with no pause between them count as one
+event, which has no such line.</p>
+
 <h2>Sources and science</h2>
 <p>Vigor's body energy model is built on published, peer reviewed research. These
 are the primary sources behind how it reads sleep, heart rate, heart rate
